@@ -1,6 +1,10 @@
 using Autofac;
+using Cortex.Mediator.DependencyInjection;
+using Demo.Application.Contracts;
+using Demo.Application.Features.ProductManagement.Commands;
+using Demo.Infrastructure.Data;
+using Demo.Infrastructure.Extentions;
 using Demo.web.Code;
-using Demo.web.Data;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.CodeAnalysis.CSharp;
 using Microsoft.EntityFrameworkCore;
@@ -19,14 +23,18 @@ try
     // Add services to the container.
     var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
     builder.Services.AddDbContext<ApplicationDbContext>(options =>
-        options.UseSqlServer(connectionString));
+        options.UseSqlServer(connectionString, x=> x.MigrationsAssembly("Demo.Infrastructure")));
     builder.Services.AddDatabaseDeveloperPageExceptionFilter();
 
     builder.Services.AddDefaultIdentity<IdentityUser>(options => options.SignIn.RequireConfirmedAccount = true)
         .AddEntityFrameworkStores<ApplicationDbContext>();
     builder.Services.AddControllersWithViews();
 
-    builder.Services.AddScoped<IEmailSender, TextEmailSender>();
+    //builder.Services.AddScoped<IEmailSender, TextEmailSender>();
+    builder.Services.AddScoped<IEmailSender>(provider =>
+    {
+        return new TextEmailSender("admin@gmail.com");
+    });
 
     #region Autofac Configuration
     //builder.Host.UseServiceProviderFactory( new Autofac.Extensions.DependencyInjection.AutofacServiceProviderFactory() );
@@ -42,6 +50,19 @@ try
         .MinimumLevel.Override("microsoft", Serilog.Events.LogEventLevel.Warning)
         .Enrich.FromLogContext()
         .ReadFrom.Configuration(context.Configuration));
+
+    #endregion
+
+    #region
+    builder.Services.AddDependency();
+
+    #endregion
+
+    #region Context Mediator Configuration
+    builder.Services.AddCortexMediator(
+        new[] { typeof(Program), typeof(IApplicationUnitOfWork) },
+        options => options.AddDefaultBehaviors()
+        );
 
     #endregion
 
@@ -68,6 +89,11 @@ try
     app.MapStaticAssets();
 
     app.MapControllerRoute(
+       name: "area",
+       pattern: "{area:exists}/{controller=Dashboard}/{action=Index}/{id?}")
+       .WithStaticAssets();
+
+    app.MapControllerRoute(
         name: "default",
         pattern: "{controller=Home}/{action=Index}/{id?}")
         .WithStaticAssets();
@@ -77,9 +103,18 @@ try
 
     app.Run();
 }
+//catch (Exception ex)
+//{
+//    Log.Fatal(ex, "applicadtion startup failed");
+//}
+
 catch (Exception ex)
 {
-    Log.Fatal(ex, "applicadtion startup failed");
+    Log.Fatal(ex, "Application startup failed");
+
+    Console.WriteLine(ex.ToString());
+
+    throw;
 }
 
 finally

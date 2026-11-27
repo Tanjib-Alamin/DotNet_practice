@@ -1,0 +1,9 @@
+2026-11-26 00:47:06 [INF] sending test email
+2026-11-26 00:49:18 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-11-26 00:49:18 [INF] Executing command ProductAddCommand
+2026-11-26 00:49:19 [INF] Command ProductAddCommand executed successfully in 1055 ms
+2026-11-26 00:49:19 [INF] sending test email
+2026-11-26 23:24:07 [INF] sending test email
+2026-11-26 23:24:31 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-11-26 23:24:31 [INF] Executing query GetpProductByIdQuery
+2026-11-26 23:24:32 [INF] Query GetpProductByIdQuery executed successfully in 876 ms

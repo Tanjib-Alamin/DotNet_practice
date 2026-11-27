@@ -7,32 +7,144 @@
       "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.application\\features\\productmanagement\\queries\\getpproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|solutionrelative:demo.application\\features\\productmanagement\\queries\\getpproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.application\\features\\productmanagement\\queries\\getproductbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|solutionrelative:demo.application\\features\\productmanagement\\queries\\getproductbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.application\\features\\productmanagement\\commands\\productaddcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|solutionrelative:demo.application\\features\\productmanagement\\commands\\productaddcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.application\\features\\productmanagement\\commands\\productaddcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|solutionrelative:demo.application\\features\\productmanagement\\commands\\productaddcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\logs\\log-20261023.log||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\logs\\log-20261023.log||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.application\\contracts\\iapplicationunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|solutionrelative:demo.application\\contracts\\iapplicationunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\logs\\log-20261023.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\logs\\log-20261023.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.infrastructure\\data\\repositorys\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|solutionrelative:demo.infrastructure\\data\\repositorys\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\code\\textemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\code\\textemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.infrastructure\\data\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|solutionrelative:demo.infrastructure\\data\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.domain\\contracts\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|solutionrelative:demo.domain\\contracts\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.domain\\contracts\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|solutionrelative:demo.domain\\contracts\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.infrastructure\\data\\repositorys\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|solutionrelative:demo.infrastructure\\data\\repositorys\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.infrastructure\\extentions\\dependencyinjections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|solutionrelative:demo.infrastructure\\extentions\\dependencyinjections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.domain\\contracts\\iaggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|solutionrelative:demo.domain\\contracts\\iaggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\controllers\\viewcontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\controllers\\viewcontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|solutionrelative:demo.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.infrastructure\\data\\applicationunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|solutionrelative:demo.infrastructure\\data\\applicationunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|solutionrelative:demo.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\code\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\code\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.infrastructure\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|solutionrelative:demo.infrastructure\\data\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\code\\htmlemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\code\\htmlemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\demo.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\demo.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.application\\contracts\\repositorys\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|solutionrelative:demo.application\\contracts\\repositorys\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.application\\demo.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AAD9953B-8016-4525-8130-A1EED4D129CF}|Demo.Application\\Demo.Application.csproj|solutionrelative:demo.application\\demo.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.domain\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|solutionrelative:demo.domain\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.domain\\demo.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{67C6271F-C0DE-41AA-9378-0EE3F708D003}|Demo.Domain\\Demo.Domain.csproj|solutionrelative:demo.domain\\demo.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.infrastructure\\data\\migrations\\00000000000000_createidentityschema.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|solutionrelative:demo.infrastructure\\data\\migrations\\00000000000000_createidentityschema.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.infrastructure\\demo.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{320715C1-5218-4D9B-981A-3B14315072A1}|Demo.Infrastructure\\Demo.Infrastructure.csproj|solutionrelative:demo.infrastructure\\demo.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\areas\\admin\\views\\shared\\admin_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\areas\\admin\\views\\shared\\admin_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\areas\\admin\\models\\dashboardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\areas\\admin\\models\\dashboardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\views\\viewcontroller1\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\views\\viewcontroller1\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|e:\\dev-skill\\asp .net course\\practice code\\dotnet_practice\\demo\\demo.web\\models\\viewmodeltst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ACB7655-6020-12E1-BC61-419496D209C3}|Demo.web\\Demo.web.csproj|solutionrelative:demo.web\\models\\viewmodeltst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,68 +154,82 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "log-20261023.log",
-              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Logs\\log-20261023.log",
-              "RelativeDocumentMoniker": "Demo.web\\Logs\\log-20261023.log",
-              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Logs\\log-20261023.log",
-              "RelativeToolTip": "Demo.web\\Logs\\log-20261023.log",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-10-22T19:11:12.445Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "log-20261023.txt",
-              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Logs\\log-20261023.txt",
-              "RelativeDocumentMoniker": "Demo.web\\Logs\\log-20261023.txt",
-              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Logs\\log-20261023.txt",
-              "RelativeToolTip": "Demo.web\\Logs\\log-20261023.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-10-22T19:11:11.336Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\appsettings.json",
-              "RelativeDocumentMoniker": "Demo.web\\appsettings.json",
-              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\appsettings.json",
-              "RelativeToolTip": "Demo.web\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-10-22T18:51:15.137Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Program.cs",
-              "RelativeDocumentMoniker": "Demo.web\\Program.cs",
-              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Program.cs",
-              "RelativeToolTip": "Demo.web\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Title": "GetProductByIdQueryHandler.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Features\\ProductManagement\\Queries\\GetProductByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Demo.Application\\Features\\ProductManagement\\Queries\\GetProductByIdQueryHandler.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Features\\ProductManagement\\Queries\\GetProductByIdQueryHandler.cs",
+              "RelativeToolTip": "Demo.Application\\Features\\ProductManagement\\Queries\\GetProductByIdQueryHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T17:06:59.87Z",
+              "WhenOpened": "2026-11-26T16:53:18.117Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "IEmailSender.cs",
-              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Code\\IEmailSender.cs",
-              "RelativeDocumentMoniker": "Demo.web\\Code\\IEmailSender.cs",
-              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Code\\IEmailSender.cs",
-              "RelativeToolTip": "Demo.web\\Code\\IEmailSender.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "GetpProductByIdQuery.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Features\\ProductManagement\\Queries\\GetpProductByIdQuery.cs",
+              "RelativeDocumentMoniker": "Demo.Application\\Features\\ProductManagement\\Queries\\GetpProductByIdQuery.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Features\\ProductManagement\\Queries\\GetpProductByIdQuery.cs",
+              "RelativeToolTip": "Demo.Application\\Features\\ProductManagement\\Queries\\GetpProductByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T16:51:31.11Z"
+              "WhenOpened": "2026-11-26T16:50:16.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Contracts\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Demo.Domain\\Contracts\\IUnitOfWork.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Contracts\\IUnitOfWork.cs",
+              "RelativeToolTip": "Demo.Domain\\Contracts\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T17:58:40.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Contracts\\IRepository.cs",
+              "RelativeDocumentMoniker": "Demo.Domain\\Contracts\\IRepository.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Contracts\\IRepository.cs",
+              "RelativeToolTip": "Demo.Domain\\Contracts\\IRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBIAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T17:58:12.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\Repositorys\\Repository.cs",
+              "RelativeDocumentMoniker": "Demo.Infrastructure\\Data\\Repositorys\\Repository.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\Repositorys\\Repository.cs",
+              "RelativeToolTip": "Demo.Infrastructure\\Data\\Repositorys\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T17:34:03.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductAddCommandHandler.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Features\\ProductManagement\\Commands\\ProductAddCommandHandler.cs",
+              "RelativeDocumentMoniker": "Demo.Application\\Features\\ProductManagement\\Commands\\ProductAddCommandHandler.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Features\\ProductManagement\\Commands\\ProductAddCommandHandler.cs",
+              "RelativeToolTip": "Demo.Application\\Features\\ProductManagement\\Commands\\ProductAddCommandHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T17:19:35.12Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -113,34 +239,360 @@
               "RelativeDocumentMoniker": "Demo.web\\Controllers\\HomeController.cs",
               "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Demo.web\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAowCEAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwC0AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T16:47:51.791Z",
+              "WhenOpened": "2026-11-17T02:11:41.963Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "HtmlEmailSender.cs",
-              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Code\\HtmlEmailSender.cs",
-              "RelativeDocumentMoniker": "Demo.web\\Code\\HtmlEmailSender.cs",
-              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Code\\HtmlEmailSender.cs",
-              "RelativeToolTip": "Demo.web\\Code\\HtmlEmailSender.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "ProductAddCommand.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Features\\ProductManagement\\Commands\\ProductAddCommand.cs",
+              "RelativeDocumentMoniker": "Demo.Application\\Features\\ProductManagement\\Commands\\ProductAddCommand.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Features\\ProductManagement\\Commands\\ProductAddCommand.cs",
+              "RelativeToolTip": "Demo.Application\\Features\\ProductManagement\\Commands\\ProductAddCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T16:46:24.863Z"
+              "WhenOpened": "2026-11-25T17:12:58.2Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "TextEmailSender.cs",
-              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Code\\TextEmailSender.cs",
-              "RelativeDocumentMoniker": "Demo.web\\Code\\TextEmailSender.cs",
-              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Code\\TextEmailSender.cs",
-              "RelativeToolTip": "Demo.web\\Code\\TextEmailSender.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Demo.Infrastructure\\Data\\UnitOfWork.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\UnitOfWork.cs",
+              "RelativeToolTip": "Demo.Infrastructure\\Data\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-22T16:40:12.394Z"
+              "WhenOpened": "2026-11-25T18:20:03.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IApplicationUnitOfWork.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Contracts\\IApplicationUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Demo.Application\\Contracts\\IApplicationUnitOfWork.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Contracts\\IApplicationUnitOfWork.cs",
+              "RelativeToolTip": "Demo.Application\\Contracts\\IApplicationUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T18:10:00.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\Repositorys\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Demo.Infrastructure\\Data\\Repositorys\\ProductRepository.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\Repositorys\\ProductRepository.cs",
+              "RelativeToolTip": "Demo.Infrastructure\\Data\\Repositorys\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T18:29:10.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Program.cs",
+              "RelativeDocumentMoniker": "Demo.web\\Program.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Program.cs",
+              "RelativeToolTip": "Demo.web\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:21:54.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DependencyInjections.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Extentions\\DependencyInjections.cs",
+              "RelativeDocumentMoniker": "Demo.Infrastructure\\Extentions\\DependencyInjections.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Extentions\\DependencyInjections.cs",
+              "RelativeToolTip": "Demo.Infrastructure\\Extentions\\DependencyInjections.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T17:15:09.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAggregateRoot.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Contracts\\IAggregateRoot.cs",
+              "RelativeDocumentMoniker": "Demo.Domain\\Contracts\\IAggregateRoot.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Contracts\\IAggregateRoot.cs",
+              "RelativeToolTip": "Demo.Domain\\Contracts\\IAggregateRoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T17:27:02.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Demo.Infrastructure\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Demo.Infrastructure\\Data\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T17:27:32.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationUnitOfWork.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\ApplicationUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Demo.Infrastructure\\Data\\ApplicationUnitOfWork.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\ApplicationUnitOfWork.cs",
+              "RelativeToolTip": "Demo.Infrastructure\\Data\\ApplicationUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T18:05:39.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\appsettings.json",
+              "RelativeDocumentMoniker": "Demo.web\\appsettings.json",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\appsettings.json",
+              "RelativeToolTip": "Demo.web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-24T16:39:35.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ViewController1.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Controllers\\ViewController1.cs",
+              "RelativeDocumentMoniker": "Demo.web\\Controllers\\ViewController1.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Controllers\\ViewController1.cs",
+              "RelativeToolTip": "Demo.web\\Controllers\\ViewController1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T01:55:32.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Demo.Domain\\Entities\\Product.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Demo.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T16:56:45.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Demo.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Demo.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T17:08:37.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Demo.web.csproj",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Demo.web.csproj",
+              "RelativeDocumentMoniker": "Demo.web\\Demo.web.csproj",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Demo.web.csproj",
+              "RelativeToolTip": "Demo.web\\Demo.web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-18T17:36:26.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Contracts\\Repositorys\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Demo.Application\\Contracts\\Repositorys\\IProductRepository.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Contracts\\Repositorys\\IProductRepository.cs",
+              "RelativeToolTip": "Demo.Application\\Contracts\\Repositorys\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T18:16:14.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Demo.Application.csproj",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Demo.Application.csproj",
+              "RelativeDocumentMoniker": "Demo.Application\\Demo.Application.csproj",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Application\\Demo.Application.csproj",
+              "RelativeToolTip": "Demo.Application\\Demo.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-18T16:47:30.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Demo.Domain\\ProductRepository.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\ProductRepository.cs",
+              "RelativeToolTip": "Demo.Domain\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T17:57:57.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "00000000000000_CreateIdentitySchema.Designer.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\Migrations\\00000000000000_CreateIdentitySchema.Designer.cs",
+              "RelativeDocumentMoniker": "Demo.Infrastructure\\Data\\Migrations\\00000000000000_CreateIdentitySchema.Designer.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Data\\Migrations\\00000000000000_CreateIdentitySchema.Designer.cs",
+              "RelativeToolTip": "Demo.Infrastructure\\Data\\Migrations\\00000000000000_CreateIdentitySchema.Designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T17:36:19.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Demo.Domain.csproj",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Demo.Domain.csproj",
+              "RelativeDocumentMoniker": "Demo.Domain\\Demo.Domain.csproj",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Domain\\Demo.Domain.csproj",
+              "RelativeToolTip": "Demo.Domain\\Demo.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-18T16:45:52.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Demo.Infrastructure.csproj",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Demo.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Demo.Infrastructure\\Demo.Infrastructure.csproj",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.Infrastructure\\Demo.Infrastructure.csproj",
+              "RelativeToolTip": "Demo.Infrastructure\\Demo.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-18T17:14:31.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Demo.web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Demo.web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:14:57.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Demo.web\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Demo.web\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:15:58.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Demo.web\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Demo.web\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:14:06.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Demo.web\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Demo.web\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:11:37.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DashboardModel.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Models\\DashboardModel.cs",
+              "RelativeDocumentMoniker": "Demo.web\\Areas\\Admin\\Models\\DashboardModel.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Models\\DashboardModel.cs",
+              "RelativeToolTip": "Demo.web\\Areas\\Admin\\Models\\DashboardModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:11:18.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Admin_Layout.cshtml",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Views\\Shared\\Admin_Layout.cshtml",
+              "RelativeDocumentMoniker": "Demo.web\\Areas\\Admin\\Views\\Shared\\Admin_Layout.cshtml",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Views\\Shared\\Admin_Layout.cshtml",
+              "RelativeToolTip": "Demo.web\\Areas\\Admin\\Views\\Shared\\Admin_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:03:30.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Demo.web\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Demo.web\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T17:00:36.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Views\\ViewController1\\Index.cshtml",
+              "RelativeDocumentMoniker": "Demo.web\\Views\\ViewController1\\Index.cshtml",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Views\\ViewController1\\Index.cshtml",
+              "RelativeToolTip": "Demo.web\\Views\\ViewController1\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T02:29:35.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ViewModelTst.cs",
+              "DocumentMoniker": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Models\\ViewModelTst.cs",
+              "RelativeDocumentMoniker": "Demo.web\\Models\\ViewModelTst.cs",
+              "ToolTip": "E:\\Dev-Skill\\Asp .Net Course\\practice code\\DotNet_practice\\Demo\\Demo.web\\Models\\ViewModelTst.cs",
+              "RelativeToolTip": "Demo.web\\Models\\ViewModelTst.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T02:38:56.122Z"
             }
           ]
         }

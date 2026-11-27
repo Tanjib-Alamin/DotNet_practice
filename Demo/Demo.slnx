@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="Demo.Application/Demo.Application.csproj" Id="aad9953b-8016-4525-8130-a1eed4d129cf" />
+  <Project Path="Demo.Domain/Demo.Domain.csproj" Id="67c6271f-c0de-41aa-9378-0ee3f708d003" />
+  <Project Path="Demo.Infrastructure/Demo.Infrastructure.csproj" Id="320715c1-5218-4d9b-981a-3b14315072a1" />
   <Project Path="Demo.web/Demo.web.csproj" />
 </Solution>
